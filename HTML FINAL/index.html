@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Final Project HTML</title>
+    <style>
+      body {
+        background-color: rgb(60, 248, 241);
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+
+  <body>
+    <table width="100%" cellpadding="15" cellspacing="0" border="1">
+      <tr>
+        <td width="25%">
+          <img
+            width="50"
+            height="50"
+            src="data:image/webp;base64,UklGRkoGAABXRUJQVlA4ID4GAABQLgCdASoeAR4BPp1Ook0lpCOiIbPI6LATiWlu4XKRG+xN6jGPsAN/cvQ92Tyi+B2lfmT/tP5vvz7/U+wN5VXrR/aT2PP1F//4d+q21trbW2ttba21trbW2ttba21trbW2ttba21trbW2ttbX14Pvrxw0ZhOSkEZvhdguPB1W2ttbapRc2hXxoUjU1GSwFgLAV+JKannUHjYLvEajgeJTBda2+EhH7SivOxbp3VL3Sda2bK0kMcp1sE8JltGUpeYF1GnNDuwtHk9hrbW2ttUqKw5uZgtzNRII420PdgwDixn55Il7pOlQYDs8jyKvbUT3QmSwATUyHG4Ze6Trg+NW5HtYdfi9KcY6QU8EuVba21rUHByFIfvR2KWQex32bkj/VA/R2urh1W2ttTqZJ8FQEtXFim1DcLF5T2n3NmSN7pOuHUAl95dBj7YuDy235Xw9YLX1Ut7vRYCwFgLAWAsBYCwFgLAWAsBYCwFgLAWAsBTkyr1ObKttba10AAP7+fhl4kQ/oABaYuGVND5ez/5+/TUR136YJnLLi0Ae/T4usm9v/uJ+4Y2axP+kClCHlBy6ud9yynDaU4R0eiNc1EqTmanpLpL+JZ3MjzFXWh6w2FsNzV6hwiC0sCZtYaitEERG6oeIJsoAHbrSHl97LZRcS0ZAhRCTxhLRLk6kORgvApwAnP4ASsZNWrLBDn3hKVKc4NYnHEvbBbP5z4T6AM+JmmCUasPKbNCN2BZXIrVyJ+40Hdlxm+DnfDP3I/25cK1XEQ+IO99rbPzm0AU7zksxln94ZHB/tlhvHf2pkP3l8l76CM59Qyjl4aigTx96zmZjGFRtgSvVHD0HtWeI6ft5abbqGzYWlkfQVtQ+g+UhQkXmQLxnaZgCQC7oQ7YeeBd6y/IyY+3giyMGAfn1Jn0PQWcSvLTDNNn0s/Nh3BcFPrxCfeFQbZhTd+csUnW7/3X0U++IIX41AWuXMse52//RkpgkxItLeHW+tlowCFpRBQAznEYz/Zqjdr5C7oCUOM6Ae1gcLYsKbkj8Ih2SOnrg3iKEfo6/pvxUDudEFXzXRXu8+qX9C3l+8o24vwwDqa8c4ZZC3UxzWu4AKQcOcI41BaTJacuyDITmnZLCPHdh0FBHJR95XAvtm+9MnD0n2YK1k2iNmHy11HTgISa4I9mQ5GasoNGgjP+18giNKpWYkCA+wS7iiT5jyJPNY6XXrtsHYTeUmUG2y0bog0Z5GnoI+2jROaQfTAfc34N6OOlZJQPxVpZC4A9QYkyTDN1Psdn5G4c8a38YjgivA3FB+f/NCNwd/ptyGFofqZCiwZ6UNn7I0OOxlAiw4/gsuxU7tlVEXxYvVgKOUn0dirgCe4nXrVKGJ0wyAgTfvC2VfqjMjXTlFeevKLsAGCGzhbFoPtdZCvz9Vp/IyRrg1AeYoK7aierVAIydmVxxAjaVDLbNW4oar2LIhJnLqtvp5SLFcgmiQLNa5Ib4gPOs24XFg6RSfW+hgUnXJiO4PAtjzBG+dhmz++pxWHrjqIGUIYB955RfcZfXnnAvQ8JYWwbDHqjwv0b1CVRRB80VSI5mNhGRo4AgLxAqTXC5VzcopcMBdv0sfCGMWlnvEHBO3PjIsOWjOamJCCh7f+2D/ES6VDux70EXjOyxs0DmV0VqmfwNpt/gZqYdHGj7xcVNcKLliDvYNAATHftXWp3/cdC6+ffiS5bA7WSXGUbbdP5NDsObWGqKzRM9lLhn7ryfEMvQr5kXnD+Z6kFWCT37RQW29ZuP+5Z9v94jV/lkL+tZllsHSiapKM89jOL39iwopJ1cZR+XH3KYB/iFriKABDqzVhnS4KwGpt4N0MohRnRQiGm2DoBzpjPZAvGIW7G7TlVYhIjHOraaoIFS7nKiks2ds6s8iUyPSXzSjfRUUi3bECCqDp1LBVD8giJAISfq0v7LQqSrThZgRN+uxPTxxOGrOM70oauFZ1ZBIMNBgo24NTAEMmvuMwJXUteLUD00LnfprmsJLq0wh7hrHW89BtiSDhcCHVkw6ZQlgdc9rUZKDR+LbKAbH1dni7v2+oTQhnjg5TQTqpR8D3tA/uGxF6L2Yu2ZJY6kwKSMYEW/CWLjHpesuQHJGSgAkntmAmwqLk+AAAA=="
+            alt="RK logo"
+          />
+          <h3>Built by Rohit</h3>
+        </td>
+        <td align="center">
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+          <a href="#about">About</a>
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a
+            href="#projects"
+            >Projects</a
+          >
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a
+            href="#portfolio"
+            >Portfolio</a
+          >
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a
+            href="#location"
+            >Location</a
+          >
+        </td>
+      </tr>
+    </table>
+    <br />
+    <br />
+    <center>
+      <h1>Master HTML ( Zero To Hero🚀 )</h1>
+      <p>
+        Begin your web development journey with the foundation of the internet.
+        Learn HTML from Trainer Harshit Sir and build real-world projects.
+      </p>
+      <a href="#projects">💡View My Projects</a>
+      <br />
+      <br />
+      <table border="2" cellspacing="5" cellpadding="15">
+        <tr>
+          <th>
+            <h3>6+</h3>
+            <small>PROJECTS BUILT</small>
+          </th>
+          <th>
+            <h2>100%</h2>
+            <small>PURE HTML</small>
+          </th>
+          <th>
+            <h2>∞</h2>
+            <small>POSSIBILITIES</small>
+          </th>
+        </tr>
+      </table>
+    </center>
+    <br />
+    <br />
+    <hr width="80%" />
+    <center>
+      <h4 id="about">-- ABOUT THE COURSE --</h4>
+      <h2>What is HTML</h2>
+      <table border="1" width="80%" cellpadding="20">
+        <tr>
+          <td width="20%" align="center">
+            <h1>🌐</h1>
+            <h1>&lt;/&gt;</h1>
+          </td>
+          <td>
+            <h4>HyperText Markup Language</h4>
+            <p>
+              HTML is the <b>backbone of every website</b> on the internet. It's
+              a markup language that defines the structure and content of web
+              pages. Every website you visit – from Google to Instagram, from
+              e-commerce stores to online banking portals – is built upon HTML.
+            </p>
+            <p>
+              At <b>TAP Academy</b>, we believe in learning by doing. Under the
+              guidance of <b>Trainer Harshit Sir</b>, you'll not only understand
+              HTML concepts but also apply them through hands-on projects.
+            </p>
+            <br />
+            <table border="1" cellspacing="5">
+              <tr>
+                <td>✓ Semantic Elements</td>
+                <td>✓ Forms & Inputs</td>
+                <td>✓ Tables & Lists</td>
+                <td>✓ Multimedia</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </center>
+    <br /><br />
+    <hr width="80%" />
+    <center>
+      <h1 id="projects">My HTML Projects</h1>
+      <p>
+        Explore 6 amazing projects built during my HTML learning journey at TAP
+        Academy<br />
+        under Trainer Harshit Sir's guidance.
+      </p>
+
+      <br /><br />
+
+      <table width="80%" cellspacing="20">
+        <tr>
+          <td width="33%">
+            <table width="100%" height="300" border="3">
+              <tr>
+                <td align="center" height="100">
+                  <h1>&#127909;</h1>
+                </td>
+              </tr>
+              <tr>
+                <td height="320" valign="top">
+                  <table cellpadding="20">
+                    <tr>
+                      <td>
+                        <small><b>PROJECT 01</b></small>
+                        <h3>MultiNest</h3>
+                        <p>
+                          <small
+                            >Tags: audio, video, source, img, poster, controls,
+                            pre, mark, del, ins, abbr, strong, em</small
+                          >
+                        </p>
+                        <a
+                          href="./project1.html"
+                          target="_blank"
+                          ><b>→ View Project</b></a
+                        >
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+          <td width="33%">
+            <table width="100%" height="300" border="3">
+              <tr>
+                <td align="center" height="100">
+                  <h1>&#128203;</h1>
+                </td>
+              </tr>
+              <tr>
+                <td height="320" valign="top">
+                  <table cellpadding="20">
+                    <tr>
+                      <td>
+                        <small><b>PROJECT 02</b></small>
+                        <h3>My Life & Skills</h3>
+                        <p>
+                          <small
+                            >Tags: ol (type A/I), ul (disc/square), li, dl, dt,
+                            dd, nested lists</small
+                          >
+                        </p>
+                        <a
+                          href="./project2.html"
+                          target="_blank"
+                          ><b>→ View Project</b></a
+                        >
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+          <td width="33%">
+            <table width="100%" height="300" border="3">
+              <tr>
+                <td align="center" height="100">
+                  <h1>📊</h1>
+                </td>
+              </tr>
+              <tr>
+                <td height="320" valign="top">
+                  <table cellpadding="20">
+                    <tr>
+                      <td>
+                        <small><b>PROJECT 03</b></small>
+                        <h3>Full Stack Developer - Portfolio</h3>
+                        <p>
+                          <small
+                            >Tags: nav, section, blockquote, cite, q, address,
+                            figure, figcaption, details, summary, footer, abbr,
+                            mark, code, kbd, samp, var, sub, sup</small
+                          >
+                        </p>
+                        <a
+                          href="./project3.html"
+                          target="_blank"
+                          ><b>→ View Project</b></a
+                        >
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <tr>
+          <td width="33%">
+            <table width="100%" height="300" border="3">
+              <tr>
+                <td align="center" height="100">
+                  <h1>👨‍💻</h1>
+                </td>
+              </tr>
+              <tr>
+                <td height="320" valign="top">
+                  <table cellpadding="20">
+                    <tr>
+                      <td>
+                        <small><b>PROJECT 04</b></small>
+                        <h3>Time Table</h3>
+                        <p>
+                          <small
+                            >Tags: table, caption, thead, tbody, tr, th, td,
+                            rowspan, colspan, border, cellpadding</small
+                          >
+                        </p>
+                        <a
+                          href="./project4.html"
+                          target="_blank"
+                          ><b>→ View Project</b></a
+                        >
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td width="33%">
+            <table width="100%" height="300" border="3">
+              <tr>
+                <td align="center" height="100">
+                  <h1>&#128221;</h1>
+                </td>
+              </tr>
+              <tr>
+                <td height="320" valign="top">
+                  <table cellpadding="20">
+                    <tr>
+                      <td>
+                        <small><b>PROJECT 05</b></small>
+                        <h3>Registration Form</h3>
+                        <p>
+                          <small
+                            >Tags: form, fieldset, legend, label, input
+                            (text/email/tel/password/date/radio/checkbox/file/url),
+                            select, option, textarea, button</small
+                          >
+                        </p>
+                        <a
+                          href="./project5.html"
+                          target="_blank"
+                          ><b>→ View Project</b></a
+                        >
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td width="33%">
+            <table width="100%" height="300" border="3">
+              <tr>
+                <td align="center" height="100">
+                  <h1>🌍</h1>
+                </td>
+              </tr>
+              <tr>
+                <td height="320" valign="top">
+                  <table cellpadding="20">
+                    <tr>
+                      <td>
+                        <small><b>PROJECT 06</b></small>
+                        <h3>Travel Guide</h3>
+                        <p>
+                          <small
+                            >Tags: header, nav, main, section, article, footer,
+                            iframe (Google Maps embed), img, form, input,
+                            textarea, button</small
+                          >
+                        </p>
+                        <a
+                          href="./project6.html"
+                          target="_blank"
+                          ><b>→ View Project</b></a
+                        >
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </center>
+    <br />
+    <br />
+    <hr width="80%" />
+    <center>
+      <h1 id="portfolio">Portfolio</h1>
+      <p>Visit My Protfolio to explore more:</p>
+      <br />
+      <table cellpadding="30" border="3">
+        <tr>
+          <td align="center">
+            <img
+              src="data:image/webp;base64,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"
+              alt=""
+              width="80"
+              height="80"
+            />
+            <h3>Rohit Kanakuppi</h3>
+            <p>
+              <i
+                >Final-Year CSE Student | Python & ML Enthusiast | Java
+                Full-Stack Intern | Aspiring Software Developer</i
+              >
+            </p>
+            <br />
+            <a href="https://rohitskanakuppi.lovable.app" target="_blank">
+              <b>👉 Visit My Potfolio</b>
+            </a>
+          </td>
+        </tr>
+      </table>
+    </center>
+    <center>
+      <h4 id="location">━━━ FIND US ━━━</h4>
+      <h1>TAP Academy — BTM Layout Campus</h1>
+      <p>Find us on the map:</p>
+      <br />
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.866285811296!2d77.60805687597387!3d12.91631448739398!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3d6411bbb945%3A0x884e5e751a18bc1!2sTAP%20ACADEMY%20BTM!5e0!3m2!1sen!2sin!4v1750248777666!5m2!1sen!2sin"
+        width="90%"
+        height="450"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="TAP Academy Map"
+      >
+      </iframe>
+    </center>
+    <hr />
+    <table cellpadding="20" border="0">
+      <tr>
+        <td width="33%">
+          <img
+            src="https://yt3.googleusercontent.com/04F2w7EJARCVkThsC-cyLHK-rF3kT-fR5mdmL5Rd-XJ_Mucmukw4nwx3S62VdIEubxdhCKcGkg=s900-c-k-c0x00ffffff-no-rj"
+            alt="TAP Academy Logo"
+            width="30"
+            height="30"
+          />
+          <b>TAP Academy</b>
+        </td>
+        <td width="34%" align="center">
+          <small
+            >© 2026 TAP Academy. HTML Project by Rohit under guidance of Trainer
+            Harshit Sir.</small
+          >
+        </td>
+        <td width="33%" align="right">
+          <a href="#about">About</a> &nbsp;|&nbsp;
+          <a href="#projects">Projects</a> &nbsp;|&nbsp;
+          <a href="#portfolio">Portfolio</a>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

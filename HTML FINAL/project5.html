@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+
+  </head>
+  <body>
+    <form action="">
+      <fieldset>
+        <legend> Personal Details</legend>
+        <table>
+        <tr>
+          <td>
+            <label for="fname">First Name</label>
+          </td>
+          <td>
+            <input
+              type="text"
+              name="fname"
+              id="fname"
+              maxlength="15"
+              placeholder="Ex: Ram"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="lname">Last Name</label>
+          </td>
+          <td>
+            <input
+              type="text"
+              name="lname"
+              id="lname"
+              maxlength="20"
+              placeholder="Ex: Kanakuppi"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="phNo">Phone Number</label>
+          </td>
+          <td>
+            <input type="tel" name="phNo" id="phNo" placeholder="Ex: 748-389-8752" required />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="email">Email</label>
+          </td>
+          <td>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Ex: ramk@gmail.com"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="password">Password</label>
+          </td>
+          <td>
+            <input
+              type="password"
+              name="password"
+              minlength="8"
+              placeholder="min 8 characters"
+              id="password"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>
+              <label for="dob">DOB</label>
+          </td>
+          <td>
+              <input type="date" name="dob" id="dob">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="gender">Gender</label>
+          </td>
+          <td>
+            <input type="radio" name="gender" id="gender" value="Male" /><label
+              >Male</label
+            >
+            <input
+              type="radio"
+              name="gender"
+              id="gender"
+              value="Female"
+            /><label>Female</label>
+            <input
+              type="radio"
+              name="gender"
+              id="gender"
+              value="Others"
+            /><label>Others</label>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="country">Choose Your Country</label>
+          </td>
+          <td>
+            <select name="country" id="country">
+              <option value="none" selected disabled>--Select--</option>
+              <option value="india">India</option>
+              <option value="russia">Russia</option>
+              <option value="Eu">European Union</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <label for="doc">Upload Resume</label>
+          </td>
+          <td>
+            <input type="file">
+          </td>
+        </tr>
+      </table>
+      </fieldset>
+      <br>
+      <fieldset>
+        <legend>Course Details</legend>
+        <table>
+          <tr>
+            <td>
+              <label for="course">Select Course</label>
+            </td>
+            <td>
+              <select name="course" id="course">
+                <option value="none" selected disabled>--Select Course--</option>
+                <option value="jStack">Java Full Stack</option>
+                <option value="pyStack">Python Full Stack</option>
+                <option value="mern"> MERN Stack</option>
+                <option value="pyDS">Python For Data Science</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="mode">Course Mode</label>
+            </td>
+            <td>
+              <input type="radio" name="mode" id="mode" value="online"><label>ONLINE</label>
+              <input type="radio" name="mode" id="mode" value="offline"><label>OFFLINE</label>
+            </td>
+          </tr>
+          <tr>
+          <td>
+            <label for="comment">Comments</label>
+          </td>
+          <td>
+            <textarea   placeholder="Enter your comments" name="comment" id="comment" rows="6" cols="30"></textarea>
+            <br />
+          </td>
+        </tr>
+        </table>
+      </fieldset>
+      <br>
+            <input type="reset" />
+            <input type="submit" />
+
+    </form>
+  </body>
+</html>
