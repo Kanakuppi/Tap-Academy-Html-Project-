@@ -1,0 +1,84 @@
+body{
+    background-image: radial-gradient(circle, #e52727, #e41e34, #e11641, #de114c, #d91156, #d4155f, #ce1a67, #c7206e, #bf2776, #b52e7c, #ab3482, #a13987);;
+}
+h1{
+    background-color: #b3ff00;
+    border-radius: 15px;
+    text-align: center;
+    padding: 10px;
+    font-family: Outfit, Arial, sans-serif;
+    font-weight: 1000;
+    cursor: pointer;
+}
+h2{
+    background-color: rgb(121, 145, 153);
+    border-radius: 5px;
+    padding: 3px;
+    border-left: 8px solid rgb(47, 186, 255);
+}
+h3{
+    color: rgb(250, 215, 19);
+    margin-bottom: 20px;
+    text-align: center;
+}
+h3.song{
+    color: rgb(250, 215, 19);
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+audio{
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: 5px -7px 25px #0083ec;
+}
+hr{
+    height: 5px;
+    border: none;
+    background: linear-gradient(to right, transparent, #34d13a, transparent);
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+p{
+    border-radius: 5px;
+    background-color: rgb(106, 209, 225);
+    padding: 5px;
+    border-left: 5px solid rgb(32, 32, 236);
+    margin: 0 300px 20px;
+}
+
+abbr{
+    color: #ffe5db;
+}
+
+video{
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgb(238, 255, 0);
+    margin: 0;
+    padding: 0;
+    display: block;
+    margin: 0 auto;
+    
+
+}
+img{
+    border-radius: 10px;
+    box-shadow: 0 0 30px #b3fc09;
+    display: block;
+    margin: 0 auto;
+}
+mark{
+    color: #08f000;
+    background-color:transparent;
+}
+
+.pop {
+  display: inline-block;
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Pop when h1 is hovered */
+h1:hover .pop {
+  transform: scale(1.5);
+}
+
